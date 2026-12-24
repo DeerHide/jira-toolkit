@@ -25,8 +25,8 @@ keyring>=25.7.0
 pre-commit>=3.0.0
 # Security floor for pre-commit's transitive virtualenv (activation/seed GHSAs through 21.14.13)
 virtualenv>=21.14.13
-# Security floor for virtualenv/python-discovery transitive filelock (GHSA-8mx5-7m5m-r77g, GHSA-69hj-f68j-2879)
-filelock>=4.2.1
+# Security floor for virtualenv/python-discovery transitive filelock (patched in 4.3.0)
+filelock>=4.3.0
 pyinstaller>=6.15.0
 # 2026.2+ ships hook-rich, which collects Rich 14.3+ unicode tables for freezes.
 pyinstaller-hooks-contrib>=2026.2
